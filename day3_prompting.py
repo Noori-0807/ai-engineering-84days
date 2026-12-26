@@ -56,7 +56,7 @@ if __name__ == "__main__":
     2. Assess business/revenue impact.
     3. Decide final severity (LOW, MEDIUM, HIGH, CRITICAL) and affected module.
 
-    Ticket: 'Payment gateway times out when applying discount coupon on checkout.'
+    Ticket: 'Payment gateway times out wpython day3_prompting.pyhen applying discount coupon on checkout.'
     """
 
     run_experiment("1. Zero-Shot", zero_shot)
