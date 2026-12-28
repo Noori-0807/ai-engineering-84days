@@ -1,0 +1,17 @@
+{
+    "role_title": "Backend & AI Intern",
+    "experience_years": 0,
+    "must_have_skills": [
+        "Python",
+        "Java",
+        "REST APIs",
+        "SQL"
+    ],
+    "good_to_have_skills": [
+        "LLM APIs",
+        "FastAPI",
+        "Docker"
+    ],
+    "is_remote": true,
+    "match_tip": "Highlight any personal or academic projects involving Python, REST APIs, and SQL on your resume."
+}
