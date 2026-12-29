@@ -1,0 +1,26 @@
+[
+    {
+        "mode": "Concise_Interviewer",
+        "temperature": 0.1,
+        "latency_seconds": 6.41,
+        "input_tokens": 33,
+        "output_tokens": 49,
+        "response": "* Grounds the LLM's generation in specific, retrieved external documents rather than relying solely on its parametric memory.\n* Restricts the model's search and context scope, forcing it to synthesize answers from provided factual sources instead of guessing."
+    },
+    {
+        "mode": "Beginner_Tutor",
+        "temperature": 0.7,
+        "latency_seconds": 0.79,
+        "input_tokens": 38,
+        "output_tokens": 76,
+        "response": "Imagine an AI is a student taking a closed-book exam, where it often has to guess (hallucinate) when it forgets. \nRAG is like letting the student open a textbook during the test to look up the exact facts before answering. \nInstead of relying purely on its memory, it checks the right source first, so its answers are actually true."
+    },
+    {
+        "mode": "Code_Architect",
+        "temperature": 0.2,
+        "latency_seconds": 5.31,
+        "input_tokens": 36,
+        "output_tokens": 56,
+        "response": "RAG shifts the LLM's role from open-ended generation to constrained extraction by injecting retrieved, context-specific external documents into the prompt. Edge cases include irrelevant chunks poisoning the context and vector search failing on nuanced queries; trade-offs balance retrieval latency against generation accuracy."
+    }
+]
